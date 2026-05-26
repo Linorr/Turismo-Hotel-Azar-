@@ -1,0 +1,863 @@
+/* ======================================== */
+/* AYUDA TURISTICA HOTEL AZAR */
+/* BIEMOT PROGRAMMING SERVICE SL 2026 */
+/* ======================================== */
+
+/* ========================= */
+/* VARIABLES */
+/* ========================= */
+
+:root {
+
+    --verde-principal: #1f5f3b;
+    --verde-secundario: #2f7d4c;
+    --verde-claro: #dff3e3;
+    --verde-fondo: #f4faf5;
+    --verde-oscuro: #103b24;
+
+    --blanco: #ffffff;
+    --gris-claro: #f5f5f5;
+    --texto: #2b2b2b;
+
+    --sombra: 0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================= */
+/* HTML */
+/* ========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+    background: var(--verde-fondo);
+    color: var(--texto);
+    line-height: 1.7;
+    overflow-x: hidden;
+
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+.header {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 60px;
+
+    background: rgba(16, 59, 36, 0.90);
+
+    backdrop-filter: blur(8px);
+
+    z-index: 9999;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.logo-container {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.logo {
+
+    width: 70px;
+    height: auto;
+
+    background: white;
+
+    padding: 8px;
+
+    border-radius: 15px;
+
+}
+
+.logo-container h1 {
+
+    color: white;
+    font-size: 1.5rem;
+
+}
+
+.logo-container p {
+
+    color: #cce8d5;
+    font-size: 0.9rem;
+
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar {
+
+    display: flex;
+    gap: 30px;
+
+}
+
+.navbar a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+
+    position: relative;
+
+}
+
+.navbar a:hover {
+
+    color: #b8f1c9;
+
+}
+
+.navbar a::after {
+
+    content: '';
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0%;
+
+    height: 2px;
+
+    background: #b8f1c9;
+
+    transition: 0.3s;
+
+}
+
+.navbar a:hover::after {
+
+    width: 100%;
+
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero {
+
+    height: 100vh;
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    text-align: center;
+
+}
+
+/* OSCURECER FONDO */
+
+.hero::before {
+
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.45);
+
+}
+
+/* CONTENIDO */
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    color: white;
+
+    max-width: 900px;
+
+    padding: 20px;
+
+}
+
+.hero-logo {
+
+    width: 180px;
+
+    margin-bottom: 30px;
+
+    background: rgba(255,255,255,0.95);
+
+    padding: 15px;
+
+    border-radius: 25px;
+
+    box-shadow: var(--sombra);
+
+}
+
+/* TITULO */
+
+.hero h2 {
+
+    font-size: 4.5rem;
+
+    margin-bottom: 25px;
+
+    line-height: 1.1;
+
+}
+
+/* TEXTO */
+
+.hero p {
+
+    font-size: 1.3rem;
+
+    margin-bottom: 40px;
+
+    color: #e7f5ea;
+
+}
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+.hero-buttons {
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 16px 34px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.4s;
+
+    font-size: 1rem;
+
+}
+
+/* BOTON PRINCIPAL */
+
+.btn-primary {
+
+    background: var(--verde-principal);
+
+    color: white;
+
+}
+
+.btn-primary:hover {
+
+    background: var(--verde-secundario);
+
+    transform: translateY(-5px);
+
+}
+
+/* BOTON BORDE */
+
+.btn-outline {
+
+    border: 2px solid white;
+
+    color: white;
+
+}
+
+.btn-outline:hover {
+
+    background: white;
+
+    color: black;
+
+}
+
+/* ========================= */
+/* SECCIONES */
+/* ========================= */
+
+.section {
+
+    padding: 110px 10%;
+
+}
+
+/* ========================= */
+/* TITULOS */
+/* ========================= */
+
+.section-title {
+
+    font-size: 3rem;
+
+    text-align: center;
+
+    color: var(--verde-principal);
+
+    margin-bottom: 60px;
+
+}
+
+/* ========================= */
+/* INTRO GRID */
+/* ========================= */
+
+.intro-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 50px;
+
+    align-items: center;
+
+}
+
+.intro-grid p {
+
+    margin-bottom: 25px;
+
+    font-size: 1.1rem;
+
+}
+
+/* ========================= */
+/* IMAGEN REDONDEADA */
+/* ========================= */
+
+.rounded-image {
+
+    width: 100%;
+
+    border-radius: 30px;
+
+    box-shadow: var(--sombra);
+
+}
+
+/* ========================= */
+/* FONDO CLARO */
+/* ========================= */
+
+.bg-light {
+
+    background: #e8f6ea;
+
+}
+
+/* ========================= */
+/* TARJETAS */
+/* ========================= */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 35px;
+
+}
+
+.card {
+
+    background: white;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    box-shadow: var(--sombra);
+
+    transition: 0.4s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-12px);
+
+}
+
+/* IMAGEN TARJETA */
+
+.card img {
+
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+
+}
+
+/* CONTENIDO TARJETA */
+
+.card-content {
+
+    padding: 30px;
+
+}
+
+.card-content h3 {
+
+    color: var(--verde-principal);
+
+    margin-bottom: 15px;
+
+    font-size: 1.6rem;
+
+}
+
+/* ========================= */
+/* GALERIA */
+/* ========================= */
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 20px;
+
+}
+
+.gallery img {
+
+    width: 100%;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    box-shadow: var(--sombra);
+
+    cursor: pointer;
+
+    transition: 0.4s;
+
+}
+
+.gallery img:hover {
+
+    transform: scale(1.03);
+
+}
+
+/* ========================= */
+/* PDFS */
+/* ========================= */
+
+.bg-dark {
+
+    background: linear-gradient(
+        135deg,
+        #103b24,
+        #1f5f3b
+    );
+
+}
+
+.white {
+
+    color: white;
+
+}
+
+/* GRID PDF */
+
+.pdf-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 25px;
+
+}
+
+/* TARJETA PDF */
+
+.pdf-card {
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+
+    color: white;
+
+    padding: 40px 30px;
+
+    border-radius: 25px;
+
+    text-decoration: none;
+
+    transition: 0.4s;
+
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+}
+
+.pdf-card:hover {
+
+    transform: translateY(-8px);
+
+    background: rgba(255,255,255,0.18);
+
+}
+
+.pdf-card i {
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+
+}
+
+.pdf-card h3 {
+
+    margin-bottom: 15px;
+
+}
+
+/* ========================= */
+/* HOTEL */
+/* ========================= */
+
+.hotel-box {
+
+    background: white;
+
+    border-radius: 30px;
+
+    padding: 60px;
+
+    text-align: center;
+
+    box-shadow: var(--sombra);
+
+}
+
+.hotel-box h2 {
+
+    color: var(--verde-principal);
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+
+}
+
+.hotel-links {
+
+    margin-top: 35px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+.hotel-links a {
+
+    text-decoration: none;
+
+    color: var(--verde-secundario);
+
+    font-size: 1.1rem;
+
+    font-weight: 600;
+
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer {
+
+    background: var(--verde-oscuro);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+}
+
+.footer-logo {
+
+    width: 120px;
+
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+footer h3 {
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+
+}
+
+.footer-links {
+
+    margin-top: 30px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+}
+
+.footer-links a {
+
+    color: #dff3e3;
+
+    text-decoration: none;
+
+}
+
+.creator {
+
+    margin-top: 40px;
+
+    font-size: 0.95rem;
+
+    color: #b8d8c0;
+
+}
+
+/* ========================= */
+/* ANIMACIONES */
+/* ========================= */
+
+.fade-in {
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+    transition: all 1s ease;
+
+}
+
+.fade-in.visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+/* ========================= */
+/* SCROLL BAR */
+/* ========================= */
+
+::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #d8eadf;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: var(--verde-principal);
+
+    border-radius: 10px;
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 1024px) {
+
+    .header {
+
+        padding: 20px 30px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 3rem;
+
+    }
+
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .header {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+    .navbar {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 18px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 2.4rem;
+
+    }
+
+    .hero p {
+
+        font-size: 1rem;
+
+    }
+
+    .section-title {
+
+        font-size: 2.2rem;
+
+    }
+
+    .section {
+
+        padding: 80px 7%;
+
+    }
+
+    .hotel-box {
+
+        padding: 40px 25px;
+
+    }
+
+}
+
+/* MOVIL */
+
+@media (max-width: 480px) {
+
+    .hero h2 {
+
+        font-size: 2rem;
+
+    }
+
+    .hero-logo {
+
+        width: 140px;
+
+    }
+
+    .btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+}
